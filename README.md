@@ -21,10 +21,10 @@ Consume la API REST del repositorio [`wfhgdev/volumelab-backend`](https://github
 
 | Resultado | Total | ✅ Passed | ❌ Failed | 💥 Errores | ⏭️ Skipped | ⏱️ Duración |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **✅ Correcto** | 106 | 106 | 0 | 0 | 0 | 3.2 s |
+| **✅ Correcto** | 106 | 106 | 0 | 0 | 0 | 3.1 s |
 
-- **Rama:** `main` · **Commit:** [`958bd19`](https://github.com/wfhgdev/volumelab-frontend/commit/958bd19f41788c86bd2b77fbffb3b76a9ee86f1a) · **Ejecución:** [#48955509259](https://github.com/wfhgdev/volumelab-frontend/actions/runs/48955509259)
-- **Última actualización:** 12/12/2026 10:03 CET
+- **Rama:** `main` · **Commit:** [`15aded3`](https://github.com/wfhgdev/volumelab-frontend/commit/15aded359f0c5d71b426dbb478549d6702a4f3c4) · **Ejecución:** [#49402873385](https://github.com/wfhgdev/volumelab-frontend/actions/runs/49402873385)
+- **Última actualización:** 14/12/2026 22:58 CET
 
 <details>
 <summary><strong>Resultados por módulo de test (26)</strong></summary>
@@ -39,16 +39,16 @@ Consume la API REST del repositorio [`wfhgdev/volumelab-backend`](https://github
 | `catalogSearch` | 3 | 0 | 0 | 0 | 0.0 s |
 | `createExerciseValidation` | 5 | 0 | 0 | 0 | 0.0 s |
 | `exerciseDetail` | 4 | 0 | 0 | 0 | 0.0 s |
-| `exerciseDetailRequests` | 1 | 0 | 0 | 0 | 0.5 s |
+| `exerciseDetailRequests` | 1 | 0 | 0 | 0 | 0.4 s |
 | `homeData` | 6 | 0 | 0 | 0 | 0.0 s |
-| `mesocycleDashboard` | 3 | 0 | 0 | 0 | 0.5 s |
-| `mesocycleRequests` | 5 | 0 | 0 | 0 | 0.4 s |
+| `mesocycleDashboard` | 3 | 0 | 0 | 0 | 0.6 s |
+| `mesocycleRequests` | 5 | 0 | 0 | 0 | 0.3 s |
 | `mesocycles` | 7 | 0 | 0 | 0 | 0.0 s |
 | `navigation` | 3 | 0 | 0 | 0 | 0.0 s |
 | `pagination` | 3 | 0 | 0 | 0 | 0.0 s |
 | `progressRequests` | 3 | 0 | 0 | 0 | 0.3 s |
 | `saveSessionSets` | 4 | 0 | 0 | 0 | 0.0 s |
-| `sessionDetails` | 4 | 0 | 0 | 0 | 0.8 s |
+| `sessionDetails` | 4 | 0 | 0 | 0 | 0.7 s |
 | `sessionExport` | 3 | 0 | 0 | 0 | 0.0 s |
 | `sessionList` | 4 | 0 | 0 | 0 | 0.0 s |
 | `sessionMetadata` | 6 | 0 | 0 | 0 | 0.0 s |
@@ -56,7 +56,7 @@ Consume la API REST del repositorio [`wfhgdev/volumelab-backend`](https://github
 | `trainingWeeks` | 6 | 0 | 0 | 0 | 0.0 s |
 | `weeklyOneRm` | 3 | 0 | 0 | 0 | 0.0 s |
 | `weeklySets` | 4 | 0 | 0 | 0 | 0.0 s |
-| `workoutImages` | 7 | 0 | 0 | 0 | 0.0 s |
+| `workoutImages` | 7 | 0 | 0 | 0 | 0.1 s |
 
 </details>
 <!-- TEST-RESULTS:END -->
@@ -77,13 +77,13 @@ Consume la API REST del repositorio [`wfhgdev/volumelab-backend`](https://github
 
 | Página | Auditorías de accesibilidad superadas | Revisión manual pendiente | LCP | TBT | CLS |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| `/login` | 14 de 14 | 10 | 2.2 s | 60 ms | 0 |
-| `/register` | 21 de 21 | 10 | 2.3 s | 50 ms | 0 |
+| `/login` | 14 de 14 | 10 | 2.1 s | 90 ms | 0 |
+| `/register` | 21 de 21 | 10 | 2.4 s | 0 ms | 0 |
 
 <sub>LCP: tiempo hasta mostrar el contenido principal · TBT: tiempo que la página no responde · CLS: saltos visuales. Simulación de móvil con Lighthouse 12.6.1, 1 ejecución por página.</sub>
 
-- **Rama:** `main` · **Commit:** [`958bd19`](https://github.com/wfhgdev/volumelab-frontend/commit/958bd19f41788c86bd2b77fbffb3b76a9ee86f1a) · **Ejecución:** [ver](https://github.com/wfhgdev/volumelab-frontend/actions/runs/48955509259)
-- **Última actualización:** 12/12/2026 10:03 CET
+- **Rama:** `main` · **Commit:** [`15aded3`](https://github.com/wfhgdev/volumelab-frontend/commit/15aded359f0c5d71b426dbb478549d6702a4f3c4) · **Ejecución:** [ver](https://github.com/wfhgdev/volumelab-frontend/actions/runs/49402873385)
+- **Última actualización:** 14/12/2026 22:58 CET
 <!-- LIGHTHOUSE:END -->
 
 ## Estado de seguridad (CodeQL)
@@ -101,11 +101,11 @@ Consume la API REST del repositorio [`wfhgdev/volumelab-backend`](https://github
 
 | Lenguaje | Archivos analizados | Reglas aplicadas | Versión de CodeQL |
 | --- | ---: | ---: | --- |
-| JavaScript / TypeScript | — | 87 | 2.27.6 |
+| JavaScript / TypeScript | — | 87 | 2.27.7 |
 
 - **Alertas en GitHub:** [ver en Security](https://github.com/wfhgdev/volumelab-frontend/security/code-scanning)
-- **Rama:** `main` · **Commit:** [`958bd19`](https://github.com/wfhgdev/volumelab-frontend/commit/958bd19f41788c86bd2b77fbffb3b76a9ee86f1a) · **Ejecución:** [ver](https://github.com/wfhgdev/volumelab-frontend/actions/runs/48955509259)
-- **Última actualización:** 12/12/2026 10:03 CET
+- **Rama:** `main` · **Commit:** [`15aded3`](https://github.com/wfhgdev/volumelab-frontend/commit/15aded359f0c5d71b426dbb478549d6702a4f3c4) · **Ejecución:** [ver](https://github.com/wfhgdev/volumelab-frontend/actions/runs/49402873385)
+- **Última actualización:** 14/12/2026 22:58 CET
 <!-- CODEQL:END -->
 
 ---
